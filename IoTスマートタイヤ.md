@@ -1,6 +1,9 @@
+[[IoTコネクテッドカー市場]]
+***
 # IoTスマートタイヤ
-## ビジネス主体： 製造業界
-## 具体的事例：　住友ゴム工業の「SMART TYRE CONCEPT」 
+## 属性
+* ビジネス主体： 製造業界
+* 具体的事例：　住友ゴム工業の「SMART TYRE CONCEPT」 
 [https://www.srigroup.co.jp/innovation/report_02.html](https://www.srigroup.co.jp/innovation/report_02.html)
 
 ## ビジネスモデルキャンバス
