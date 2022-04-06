@@ -9,6 +9,7 @@ IoTビジネスモデルキャンバスの特徴的な構築ブロック
   * [[VP:生活環境の向上]]
   * [[VP:人手不足の解消]]
   * [[VP:コストの削減]]
+  * [[VP:アシスト・サポート]]
 * [[チャネル]]（CH: Channels）
 * [[顧客との関係]]（CR: Customer Relationships）
 * [[収益の流れ]]（RS: Revenue Streams）
