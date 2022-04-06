@@ -4,6 +4,7 @@
 ## 属性
 * ビジネス主体： 政府
 * 具体的事例：　OBD車検
+
 https://www.mlit.go.jp/jidosha/jidosha_OBD.html
 
 ## ビジネスモデルキャンバス
