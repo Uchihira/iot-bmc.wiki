@@ -3,7 +3,7 @@
 # 中国企業のIoTビジネスモデルキャンバス
 ![image](https://user-images.githubusercontent.com/66206319/162049776-37f7c175-bc2d-471b-9695-bfb0cd8b00cb.png)
 ## 事例
-* [[IoTシェアバイク]]
+* [[IoTシェアサイクル]]
 * [[MixIoTシステム]]
 * [[IoTスマートパーキングサービス]]
 * [[スマート街路灯]]
