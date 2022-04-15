@@ -3,7 +3,7 @@
 # IoT無人販売店舗
 ## 属性
 * ビジネス主体： IT企業
-* 具体的事例：HuaWeiの「NB-IoTシェアバイク」
+* 具体的事例：HuaWeiの「NB-IoTシェアサイクル」
 https://www.huawei.com/cn/news/2017/7/huawei-chinatelecom-ofo-nb-iot
 
 ## ビジネスモデルキャンバス
@@ -19,8 +19,7 @@ https://www.huawei.com/cn/news/2017/7/huawei-chinatelecom-ofo-nb-iot
 
 * 顧客セグメント
 * 価値提案
-  * 画像認識の活用による業務の効率化（[[VP:業務の効率化]]）
-  * 顧客データの提供・分析による商品の売上向上サポート（[[VP:購買行動データを提供する]]）
+  * NB-IoTスマートロックの活用によるユーザーの利便性改善（[[VP:ユーザーの利便性を改善する]]）
 * チャネル
 * 顧客との関係
 * 収益の流れ
