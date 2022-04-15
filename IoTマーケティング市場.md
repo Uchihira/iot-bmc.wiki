@@ -1,7 +1,7 @@
 [[IoT市場ごとの分類]]
 ***
 # IoTマーケティング市場のIoTビジネスモデルキャンバス
-![image](https://user-images.githubusercontent.com/66206319/162049776-37f7c175-bc2d-471b-9695-bfb0cd8b00cb.png)
+![image](https://user-images.githubusercontent.com/88448131/163567526-8716edf5-d719-4ae3-ba85-fa82f3940227.png)
 ## 事例
 * [[IoT無人販売店舗]]
 * [[IoT店舗接客ロボット]]
