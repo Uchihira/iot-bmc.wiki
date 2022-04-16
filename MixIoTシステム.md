@@ -1,18 +1,15 @@
-[[IoTマーケティング市場]]
+[[中国企業のIoT]]
 ***
-# IoT無人販売店舗
+# MixIoTシステム
 ## 属性
-* ビジネス主体： IT企業
-* 具体的事例：HuaWeiの「NB-IoTシェアサイクル」
-https://www.huawei.com/cn/news/2017/7/huawei-chinatelecom-ofo-nb-iot
+* ビジネス主体： スタートアップ企業
+* 具体的事例：Mixlinkerの「MixIoTシステム」
+http://www.mixlinker.com/product/22.html
 
 ## ビジネスモデルキャンバス
-![image](https://user-images.githubusercontent.com/88448131/163584560-b1491337-ec5b-47a2-a7b8-ab900f424903.png)
+<img width="482" alt="image" src="https://user-images.githubusercontent.com/88448131/163681852-540ac2da-1cf9-48a7-a437-bc31a117e2bd.png">
 
 ## 本ビジネスモデルのポイントの説明：
-　シェアバイクにNB-IoTチップセットを内蔵したスマートロックを搭載することで、コストの低下に繋げる。NB-IoTは長期間に使用し通信できる。NB-IoTスマートロックは、2Gロックと比較して、チェックアウトの遅延が25秒以上から5秒以下へと大幅に短縮され、ユーザーの利便性を改善する。
-　また、キーパートナーとしてチャイナ・テレコムとの連携のが必要である。チャイナ・テレコムはNB-IoTのネットワークを構築する。
-
 
 
 ## 構築ブロック詳細
