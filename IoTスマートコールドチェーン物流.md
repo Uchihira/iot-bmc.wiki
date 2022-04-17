@@ -19,7 +19,9 @@ https://www.easylinkin.com/IotSolution/Agriculture/info.aspx?itemid=176
 
 * 顧客セグメント
 * 価値提案
-  * ~~
+  * 損失の削減([[VP:]])
+  * 運輸状況の可視化([[VP:]])
+  * 管理レベルの向上([[VP:]])
 * チャネル
 * 顧客との関係
 * 収益の流れ
