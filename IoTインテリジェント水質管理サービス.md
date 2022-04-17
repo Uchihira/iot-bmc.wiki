@@ -18,7 +18,10 @@ https://www.easylinkin.com/SmartWaterUtilities/info.aspx?itemid=179
 
 * 顧客セグメント
 * 価値提案
-  * ~~
+  * 管理効率を高める([[VP:]])
+  * 人手の削減([[VP:]])
+  * 異常状況を通知する([[VP:]])
+  * 水汚染の防止([[VP:]])
 * チャネル
 * 顧客との関係
 * 収益の流れ
