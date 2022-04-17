@@ -6,6 +6,7 @@
 * 具体的事例：https://www.cainiao.com/
 
 ## ビジネスモデルキャンバス
+<img width="482" alt="image" src="https://user-images.githubusercontent.com/88448131/163697879-4bb4f6f4-a2f5-4e71-910e-a14f7e4dc517.png">
 
 
 ## 本ビジネスモデルのポイントの説明：
