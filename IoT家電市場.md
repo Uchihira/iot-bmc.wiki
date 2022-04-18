@@ -1,7 +1,7 @@
 [[IoT市場ごとの分類]]
 ***
 # IoT家電市場のIoTビジネスモデルキャンバス
-![image](https://user-images.githubusercontent.com/103763764/163779214-374c3be2-3e40-4aee-b068-b70334d79cc6.png)
+![image](https://user-images.githubusercontent.com/103763764/163782257-28321942-e523-462d-817e-ca685b1906d9.png)
 ## 事例
 * [[IoT家庭用ロボット]]
 * [[IoT家事アシスト家電・ロボット]]
