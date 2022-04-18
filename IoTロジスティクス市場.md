@@ -1,7 +1,7 @@
 [[IoT市場ごとの分類]]
 ***
 # IoTロジスティクス市場のIoTビジネスモデルキャンバス
-![image](https://user-images.githubusercontent.com/103763764/163784140-b7c4c390-f5c9-4846-8ff1-94d0dc00647d.png)
+![image](https://user-images.githubusercontent.com/103763764/163784915-b64030df-f5c5-4598-b71a-3d74c0fd663c.png)
 ## 事例
 * [[インテリジェントIoT需要予測サービス]]
 * [[インテリジェントIoT物流ネットワーク最適化サービス]]
