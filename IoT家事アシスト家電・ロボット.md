@@ -4,7 +4,7 @@
 ## 属性
 * ビジネス主体：製造業
 * 具体的事例：iRobot社
-* https://www.irobot-jp.com/roomba/
+https://www.irobot-jp.com/roomba/
 
 ## ビジネスモデルキャンバス
 <img width="425" alt="image" src="https://user-images.githubusercontent.com/103763764/163820324-72d17c5c-55a7-4b9c-9084-60bd71f2ade8.png">
