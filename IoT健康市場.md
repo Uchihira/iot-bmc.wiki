@@ -1,11 +1,11 @@
 [[IoT市場ごとの分類]]
 ***
-# IoT医療市場のIoTビジネスモデルキャンバス
-![image](https://user-images.githubusercontent.com/103763764/163781045-4b845b8f-e2f7-42af-b028-a78f90726c8e.png)
+# IoT健康市場のIoTビジネスモデルキャンバス
+![image](https://user-images.githubusercontent.com/103763764/163781833-ec980aea-388c-4d5f-a750-8c080c5055bc.png)
 ## 事例
-* [[インテリジェントIoTゲノム治療]]
-* [[インテリジェントIoT健康管理アシストサービス]]
-* [[インテリジェントIoT姿勢矯正]]
+* [[IoTスマート車いす]]
+* [[IoTスマート補聴器]]
+* [[IoTスマートヘルスグラス]]
 ## 構築ブロック
 * 顧客セグメント
 * 価値提案
