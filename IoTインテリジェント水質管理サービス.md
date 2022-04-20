@@ -29,3 +29,4 @@ https://www.easylinkin.com/SmartWaterUtilities/info.aspx?itemid=179
 * 主要活動
 * パートナー
 * コスト構造
+
