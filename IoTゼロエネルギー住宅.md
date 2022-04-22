@@ -16,6 +16,8 @@ https://www.enecho.meti.go.jp/category/saving_and_new/saving/general/housing/ind
 ## 構築ブロック詳細
 
 * 顧客セグメント
+  * 住宅購入者
+  * 住人
 * 価値提案
   * 電力の削減([[VP:]])
   * 地球温暖化対策への貢献([[VP:]])
